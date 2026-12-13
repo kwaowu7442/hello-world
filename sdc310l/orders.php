@@ -1,7 +1,7 @@
 <?php
-$pageTitle = 'Orders';
-include 'includes/header.php';
+require_once 'includes/config.php';
+require_once 'controllers/OrderController.php';
+
+$controller = new OrderController($pdo);
+$controller->handleRequest();
 ?>
-<h2>Orders</h2>
-<p>Place orders and view the order report here (Week 3).</p>
-<?php include 'includes/footer.php'; ?>
